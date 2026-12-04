@@ -1,6 +1,6 @@
 {
   "name": "@jswork/vite-plugin-html-build-stamp",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Inject lightweight build stamp comment into html for vite app.",
   "main": "./dist/index.cjs.js",
   "module": "./dist/index.esm.js",
@@ -32,5 +32,8 @@
     "plugin",
     "build-stamp",
     "html"
-  ]
+  ],
+  "dependencies": {
+    "@jswork/build-stamp": "^1.0.1"
+  }
 }

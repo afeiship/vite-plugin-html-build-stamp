@@ -49,6 +49,8 @@ Injected comment (top of index.html, build only by default):
 - `build_hash`: hash of collected bundle filename hashes (falls back to content hash in dev)
 - `git_commit` / `git_branch`: CI env vars first (GitLab CI, GitHub Actions), then local `git`. Missing → line omitted.
 
+Field order, comment format and the 8-char hash come from [`@jswork/build-stamp`](https://github.com/afeiship/build-stamp), so a Vite app and a plain static site produce the same stamp for the same input.
+
 ## license
 Code released under [the MIT license](https://github.com/afeiship/vite-plugin-html-build-stamp/blob/main/LICENSE.txt).
 

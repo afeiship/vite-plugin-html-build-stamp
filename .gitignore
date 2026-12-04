@@ -11,3 +11,5 @@ pnpm-lock.yaml
 dist
 
 .tmp
+bun.lock
+examples/dist-example
